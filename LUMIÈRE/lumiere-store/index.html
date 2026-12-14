@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE | Premium Shopping</title>
+    <meta name="description" content="Discover curated fashion, accessories and lifestyle essentials at LUMIÈRE.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        Complimentary shipping on orders above ₹2,499
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+            <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">♡</button>
+            <button class="cart-button" id="cartToggle">
+                Bag <span id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-bar" id="searchBar">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <button id="searchClose">✕</button>
+    </div>
+
+    <!-- Hero -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content reveal">
+                <span class="eyebrow">THE NEW SEASON COLLECTION</span>
+                <h1>Style that speaks.<br><em>Elegance that stays.</em></h1>
+                <p>Thoughtfully curated essentials for the modern lifestyle. Discover pieces you'll love, season after
+                    season.</p>
+                <a href="#shop" class="primary-btn">Explore Collection <span>↗</span></a>
+
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    Curated with intention. Made to inspire.
+                </div>
+            </div>
+
+            <div class="hero-image reveal">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200"
+                    alt="Elegant fashion collection">
+                <div class="floating-card">
+                    <span>NEW ARRIVALS</span>
+                    <strong>Timeless essentials</strong>
+                    <small>Discover the collection ↗</small>
+                </div>
+            </div>
+
+            <div class="hero-number">01 / 04</div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories section-padding">
+            <div class="section-heading reveal">
+                <div>
+                    <span class="eyebrow">EXPLORE OUR WORLD</span>
+                    <h2>Shop by category</h2>
+                </div>
+                <p>Find something that feels like you.</p>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card reveal" data-category="Fashion">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Fashion">
+                    <span>Fashion ↗</span>
+                </button>
+                <button class="category-card reveal" data-category="Accessories">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700" alt="Accessories">
+                    <span>Accessories ↗</span>
+                </button>
+                <button class="category-card reveal" data-category="Lifestyle">
+                    <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700" alt="Lifestyle">
+                    <span>Lifestyle ↗</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="shop section-padding" id="shop">
+            <div class="section-heading reveal">
+                <div>
+                    <span class="eyebrow">THE EDIT</span>
+                    <h2>Our favourites</h2>
+                </div>
+                <p>Pieces worth keeping.</p>
+            </div>
+
+            <div class="shop-toolbar">
+                <div class="filters" id="filters">
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="Fashion">Fashion</button>
+                    <button class="filter-btn" data-filter="Accessories">Accessories</button>
+                    <button class="filter-btn" data-filter="Lifestyle">Lifestyle</button>
+                </div>
+                <span class="product-count" id="productCount"></span>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <!-- Story banner -->
+        <section class="story section-padding" id="about">
+            <div class="story-image reveal">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200" alt="Our store">
+            </div>
+            <div class="story-content reveal">
+                <span class="eyebrow">A LITTLE ABOUT US</span>
+                <h2>Less, but<br><em>better.</em></h2>
+                <p>At LUMIÈRE, we believe great style is not about having more. It's about choosing better. Every piece
+                    in our collection is selected with care, quality and timeless design in mind.</p>
+                <a href="#contact" class="text-link">Discover our story ↗</a>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter section-padding" id="contact">
+            <span class="eyebrow">STAY IN THE LOOP</span>
+            <h2>A little inspiration<br>in your inbox.</h2>
+            <p>Sign up for new arrivals, thoughtful edits and special offers.</p>
+            <form id="newsletterForm">
+                <input type="email" id="emailInput" placeholder="Your email address" required>
+                <button type="submit">Subscribe ↗</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+        <p>Designed for everyday elegance.</p>
+        <div class="footer-bottom">
+            <span>© 2026 LUMIÈRE. Demo project.</span>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Cart Drawer -->
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Bag <span id="drawerCount">(0)</span></h2>
+            <button id="cartClose" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <p>Shipping and taxes calculated at checkout.</p>
+            <button class="checkout-btn" id="checkoutBtn">Continue to checkout ↗</button>
+        </div>
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
